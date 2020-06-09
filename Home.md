@@ -9,7 +9,8 @@ While publishing the artifacts to Maven central, it is advised to sign them to e
 `gpg --version`
     
 ### Generate gpg key
-  `gpg --gen-key #use defaults with 4096 as key size`
+  `gpg --gen-key #use defaults with 4096 as key size`  
+
   `gpg --list-secret-keys --keyid-format LONG`
 
 ### Update Maven settings.xml with keyname generated and passphrase used while creating.  
